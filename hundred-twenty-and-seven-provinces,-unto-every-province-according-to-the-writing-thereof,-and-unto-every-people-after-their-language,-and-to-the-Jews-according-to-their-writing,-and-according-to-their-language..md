@@ -1,0 +1,1 @@
+[[hundred]] [[twenty and seven provinces, unto every province according to the writing thereof, and unto every people after their language, and to the Jews according to their writing, and according to their language.]]
